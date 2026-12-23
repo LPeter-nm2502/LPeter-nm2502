@@ -49,7 +49,7 @@ status:      Em constante atualização 📚
 ### 💬 [Contaí](https://github.com/LPeter-nm2502/contAI_trabalho_martins)
 Site de um assistente financeiro por WhatsApp para autônomos e MEIs, com a atendente virtual **Taí**. Projeto acadêmico feito em trio.
 
-`Node.js` `Express` `Groq` `PostgreSQL` · [**ver no ar →**](https://cont-ai-trabalho-martins.vercel.app)
+`Node.js` `Express` `Groq` `PostgreSQL`
 
 ### 🎌 [Além do Desenho](https://github.com/LPeter-nm2502/Dashboard_AniManga_Themes)
 Dashboard que usa dados da AniList para mostrar os temas sociais abordados em animes e mangás.
